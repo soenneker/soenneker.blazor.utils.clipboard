@@ -46,16 +46,16 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
-        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1950" />
-        <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.68" />
+        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1952" />
+        <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.69" />
     </ItemGroup>
     <ItemGroup>
         <InternalsVisibleTo Include="Soenneker.Blazor.Utils.Clipboard.TrimSmoke" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Blazor.Extensions.IJSObjectReferences" Version="11.0.9" />
+        <PackageReference Include="Soenneker.Blazor.Extensions.IJSObjectReferences" Version="11.0.11" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.94" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.96" PrivateAssets="all" />
     </ItemGroup>
 </Project>
