@@ -46,7 +46,7 @@
 
     <ItemGroup>
         <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
-        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1953" />
+        <PackageReference Include="Soenneker.Blazor.Utils.ModuleImport" Version="11.0.1954" />
         <PackageReference Include="Soenneker.Gen.EnumValues" Version="11.0.69" />
     </ItemGroup>
     <ItemGroup>
@@ -56,6 +56,6 @@
         <PackageReference Include="Soenneker.Blazor.Extensions.IJSObjectReferences" Version="11.0.11" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.100" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.101" PrivateAssets="all" />
     </ItemGroup>
 </Project>
